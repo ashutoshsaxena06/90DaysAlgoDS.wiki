@@ -5,7 +5,7 @@ Welcome to the 90DaysJavaAlgoDS wiki!
 
 # # OOPS Concepts
 [notes](https://github.com/tamanna-verma/DSA_Notes/blob/19e5f5a5788014faba07018c6a7e4a279d6288dc/FairNotes_Day%2074%20OOPS%20(Class,Object,new,Instance,Reference)&LinkedList.pdf)
-## Interitance - 
+## Interitance
 * [javaDocs](https://docs.oracle.com/javase/tutorial/java/IandI/subclasses.html) 
 * [blog](https://javarevisited.blogspot.com/2012/10/what-is-inheritance-in-java-and-oops-programming.html#axzz7IsAnyRyn)
 * [Inheritance and Composition (Is-a vs Has-a relationship)](https://www.baeldung.com/java-inheritance-composition)
