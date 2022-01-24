@@ -1,4 +1,4 @@
-Welcome to the 90DaysAlgoDS wiki!
+Welcome to the 90DaysJavaAlgoDS wiki!
 # # JDK
 * [JVM architecture](https://dzone.com/articles/jvm-architecture-explained)
 * [Difference Between JDK vs JRE vs JVM](https://dzone.com/articles/difference-between-jdk-vs-jre-vs-jvm)
