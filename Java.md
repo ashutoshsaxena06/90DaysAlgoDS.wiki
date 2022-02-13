@@ -32,8 +32,8 @@ Welcome to the 90DaysJavaAlgoDS wiki!
 ## Functional interfaces
 
 ### Books
-[Effective Java 3rd Edition](https://github.com/ontiyonke/book-1/blob/master/%5BJAVA%5D%5BEffective%20Java%203rd%20Edition%5D.pdf)
-[Java Concurrency in Practice](https://github.com/islammohamed/books-1/blob/master/concurrency/Java%20Concurrency%20in%20Practice.pdf)
-[Head First Design Pattern 2nd Editon](https://github.com/ksatria/MK-Design-Pattern/blob/master/Ebook/Head%20First%20Design%20Patterns.pdf)
-[Ebooks design patterns](https://github.com/ksatria/MK-Design-Pattern/tree/master/Ebook)
+* [Effective Java 3rd Edition](https://github.com/ontiyonke/book-1/blob/master/%5BJAVA%5D%5BEffective%20Java%203rd%20Edition%5D.pdf)
+* [Java Concurrency in Practice](https://github.com/islammohamed/books-1/blob/master/concurrency/Java%20Concurrency%20in%20Practice.pdf)
+* [Head First Design Pattern 2nd Editon](https://github.com/ksatria/MK-Design-Pattern/blob/master/Ebook/Head%20First%20Design%20Patterns.pdf)
+* [Ebooks design patterns](https://github.com/ksatria/MK-Design-Pattern/tree/master/Ebook)
 
