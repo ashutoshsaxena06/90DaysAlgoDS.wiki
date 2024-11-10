@@ -70,7 +70,7 @@
 - **Join Communities**: Engage in performance-focused forums.
 - **Stay Updated**: Follow relevant blogs and conferences on Java performance.
 
-Resources :
+## Resources :
 - Books - [Java Concurrency in Practice](https://github.com/ashutoshsaxena06/90DaysAlgoDS/blob/main/Ebooks/Java%20Concurrency%20in%20Practice.pdf)
 
 * https://epickrram.blogspot.com/2015/09/reducing-system-jitter.html
