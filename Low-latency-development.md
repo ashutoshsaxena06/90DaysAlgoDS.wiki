@@ -90,5 +90,4 @@ Resources :
 * https://java-performance.info/blog/ (historically good posts benchmarking high-performance collections)
 * https://github.com/paritytrading  (collection of open-source FIX, SoupTCP, and exchange implementations)
 * https://blog.janestreet.com/how-to-build-an-exchange/ (How most exchanges were/are built since INET came around)
-* https://medium.com/@bless2k/low-latenc* y-java-part-i-f3c29b9f5bed
 * https://stratoflow.com/low-latency-java-applications/
